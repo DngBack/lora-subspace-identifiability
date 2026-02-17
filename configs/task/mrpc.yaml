@@ -1,0 +1,6 @@
+task: mrpc
+model_name: praisonai/Mini-Bert-Layer2
+max_length: 128
+batch_size: 16
+num_epochs: 1
+max_steps: 500

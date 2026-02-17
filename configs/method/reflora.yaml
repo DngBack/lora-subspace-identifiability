@@ -1,0 +1,8 @@
+method:
+  name: reflora
+r: 8
+lora_alpha: 16
+target_modules:
+  - q_proj
+  - v_proj
+reflora_every: 1

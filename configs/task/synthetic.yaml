@@ -1,0 +1,8 @@
+task: synthetic
+# synthetic regression: y = (W0 + DeltaW*) x + eta; train DeltaW via LoRA
+m: 256
+n: 256
+r: 8
+batch_size: 32
+num_samples: 2000
+init_b_collinear: false  # stress test: B columns nearly identical

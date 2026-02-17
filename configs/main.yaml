@@ -1,0 +1,20 @@
+defaults:
+  - task: synthetic
+  - method: lora
+
+task: synthetic
+method: lora
+exp_name: exp1
+run_dir: runs
+wandb_project: lora-identifiability
+
+optim:
+  lr: 1.0e-4
+  weight_decay: 0.01
+  optimizer: adamw
+
+seed: 0
+log_every: 10
+max_steps: 500
+fail_window: 200
+loss_explode_mult: 10.0
